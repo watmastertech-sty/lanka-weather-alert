@@ -3,7 +3,11 @@
   "issued_at_lk": "2026-12-21T05:30:00+05:30",
   "valid_until_lk": "2026-12-22T05:30:00+05:30",
   "severity": "red",
-  "sources": ["meteo.gov.lk", "DMC 117", "NBRO"],
+  "sources": [
+    "meteo.gov.lk",
+    "DMC 117",
+    "NBRO"
+  ],
   "en": {
     "title": "Depression Watch & Heavy Rain Alert",
     "summary": "Southwest Bay of Bengal disturbance monitored for potential depression development; deep-sea fishing restrictions active.",
@@ -15,5 +19,121 @@
     "summary": "නිරිතදිග බෙංගාල බොක්ක ආශ්‍රිත පද්ධතිය ගැන අවධානයෙන් සිටින්න; ගැඹුරු මුහුදු ධීවර සීමා ක්‍රියාත්මකයි.",
     "marine_zone": "05°N–02°S, 80°E–87°E (යාත්‍රා නොකරන්න)",
     "fb_caption": "Lanka Weather Alert (දෙසැ. 21): නිල තොරතුරු සඳහා meteo.gov.lk සහ DMC 117 අනුගමනය කරන්න."
-  }
+  },
+  "districts": [
+    {
+      "district": "Colombo",
+      "district_si": "කොළඹ",
+      "temp_max_c": 30.3,
+      "temp_min_c": 24.6,
+      "rain_prob_pct": 59,
+      "rain_mm": 0.0
+    },
+    {
+      "district": "Kandy",
+      "district_si": "මහනුවර",
+      "temp_max_c": 28.5,
+      "temp_min_c": 21.5,
+      "rain_prob_pct": 65,
+      "rain_mm": 2.0
+    },
+    {
+      "district": "Galle",
+      "district_si": "ගාල්ල",
+      "temp_max_c": 28.1,
+      "temp_min_c": 24.2,
+      "rain_prob_pct": 86,
+      "rain_mm": 6.2
+    },
+    {
+      "district": "Jaffna",
+      "district_si": "යාපනය",
+      "temp_max_c": 29.5,
+      "temp_min_c": 24.7,
+      "rain_prob_pct": 41,
+      "rain_mm": 0.5
+    },
+    {
+      "district": "Trincomalee",
+      "district_si": "ත්‍රිකුණාමලය",
+      "temp_max_c": 28.4,
+      "temp_min_c": 25.1,
+      "rain_prob_pct": 22,
+      "rain_mm": 1.8
+    },
+    {
+      "district": "Batticaloa",
+      "district_si": "මඩකලපුව",
+      "temp_max_c": 28.8,
+      "temp_min_c": 26.4,
+      "rain_prob_pct": 75,
+      "rain_mm": 1.5
+    },
+    {
+      "district": "Ampara",
+      "district_si": "අම්පාර",
+      "temp_max_c": 28.8,
+      "temp_min_c": 24.3,
+      "rain_prob_pct": 88,
+      "rain_mm": 1.1
+    },
+    {
+      "district": "Hambantota",
+      "district_si": "හම්බන්තොට",
+      "temp_max_c": 28.8,
+      "temp_min_c": 24.3,
+      "rain_prob_pct": 80,
+      "rain_mm": 10.1
+    },
+    {
+      "district": "Badulla",
+      "district_si": "බදුල්ල",
+      "temp_max_c": 24.2,
+      "temp_min_c": 20.7,
+      "rain_prob_pct": 96,
+      "rain_mm": 11.8
+    },
+    {
+      "district": "Nuwara Eliya",
+      "district_si": "නුවරඑළිය",
+      "temp_max_c": 19.0,
+      "temp_min_c": 13.1,
+      "rain_prob_pct": 87,
+      "rain_mm": 5.3
+    },
+    {
+      "district": "Ratnapura",
+      "district_si": "රත්නපුර",
+      "temp_max_c": 30.9,
+      "temp_min_c": 23.3,
+      "rain_prob_pct": 76,
+      "rain_mm": 8.5
+    },
+    {
+      "district": "Anuradhapura",
+      "district_si": "අනුරාධපුර",
+      "temp_max_c": 28.9,
+      "temp_min_c": 23.7,
+      "rain_prob_pct": 28,
+      "rain_mm": 0.0
+    },
+    {
+      "district": "Polonnaruwa",
+      "district_si": "පොළොන්නරුව",
+      "temp_max_c": 28.3,
+      "temp_min_c": 24.2,
+      "rain_prob_pct": 57,
+      "rain_mm": 2.9
+    },
+    {
+      "district": "Kurunegala",
+      "district_si": "කුරුණෑගල",
+      "temp_max_c": 28.5,
+      "temp_min_c": 24.0,
+      "rain_prob_pct": 51,
+      "rain_mm": 0.6
+    }
+  ],
+  "districts_updated_at_lk": "2026-12-21T03:33:47+05:30",
+  "forecast_model_source": "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)"
 }
