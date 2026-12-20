@@ -22,6 +22,7 @@ DISTRICTS = [
     {"name": "Kurunegala", "si": "කුරුණෑගල", "lat": 7.4863, "lon": 80.3623},
 ]
 
+
 def fetch_forecast(lat, lon):
     params = urllib.parse.urlencode({
         "latitude": lat,
@@ -41,10 +42,60 @@ def fetch_forecast(lat, lon):
         "rain_mm": (daily.get("precipitation_sum") or [None])[0],
     }
 
+
+def build_draft_summaries(rows, stamp_str):
+    # Rank highest rainfall first, falling back to rain probability
+    ranked = sorted(
+        rows,
+        key=lambda r: (
+            r.get("rain_mm") if r.get("rain_mm") is not None else -1,
+            r.get("rain_prob_pct") if r.get("rain_prob_pct") is not None else -1,
+        ),
+        reverse=True,
+    )
+
+    heavy_si = [
+        f"{r['district_si']} ({r['rain_mm']} මි.මී.)"
+        for r in ranked
+        if (r.get("rain_mm") is not None and r["rain_mm"] >= 20)
+    ]
+    top_si = [
+        f"{r['district_si']} {r['rain_prob_pct'] if r.get('rain_prob_pct') is not None else '—'}%"
+        for r in ranked[:4]
+    ]
+
+    if heavy_si:
+        si_body = "ඉහළ වැසි අපේක්ෂිත (ආදර්ශ): " + ", ".join(heavy_si[:5])
+    else:
+        si_body = "ප්‍රධාන වැසි අවස්ථා (ආදර්ශ): " + ", ".join(top_si)
+
+    draft_si = (
+        f"📊 දිස්ත්‍රික් ආදර්ශ දැක්ම ({stamp_str}): {si_body}. "
+        "නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න."
+    )
+
+    top_en = [
+        f"{r['district']} {r['rain_mm'] if r.get('rain_mm') is not None else '—'}mm"
+        for r in ranked[:4]
+    ]
+    draft_en = (
+        f"District model guidance ({stamp_str}): "
+        + ", ".join(top_en)
+        + ". Verify official alerts on meteo.gov.lk."
+    )
+    return draft_si, draft_en
+
+
 def main():
     path = "data/latest.json"
     with open(path, "r", encoding="utf-8") as f:
         bulletin = json.load(f)
+
+    # Preserve manual top-level alert fields and bilingual bulletin blocks
+    preserved_severity = bulletin.get("severity")
+    preserved_sources = bulletin.get("sources")
+    preserved_si = dict(bulletin.get("si") or {})
+    preserved_en = dict(bulletin.get("en") or {})
 
     rows = []
     for d in DISTRICTS:
@@ -55,16 +106,32 @@ def main():
             **fc,
         })
 
-    now_lk = datetime.now(LK_TZ).isoformat(timespec="seconds")
+    now_lk = datetime.now(LK_TZ)
+    now_iso = now_lk.isoformat(timespec="seconds")
+    stamp_short = now_lk.strftime("%d/%m %H:%M")
+
+    draft_si, draft_en = build_draft_summaries(rows, stamp_short)
+
     bulletin["districts"] = rows
-    bulletin["districts_updated_at_lk"] = now_lk
+    bulletin["districts_updated_at_lk"] = now_iso
     bulletin["forecast_model_source"] = "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)"
+    bulletin["draft_si_district_summary"] = draft_si
+    bulletin["draft_en_district_summary"] = draft_en
+
+    # Explicit guard: never overwrite manual severity, sources, or published FB captions
+    if preserved_severity is not None:
+        bulletin["severity"] = preserved_severity
+    if preserved_sources is not None:
+        bulletin["sources"] = preserved_sources
+    bulletin["si"] = preserved_si
+    bulletin["en"] = preserved_en
 
     with open(path, "w", encoding="utf-8") as f:
         json.dump(bulletin, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
-    print(f"Updated {len(rows)} districts at {now_lk}")
+    print(f"Updated {len(rows)} districts at {now_iso}")
+
 
 if __name__ == "__main__":
     main()
