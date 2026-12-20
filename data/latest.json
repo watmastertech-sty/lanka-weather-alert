@@ -1,0 +1,19 @@
+{
+  "id": "lwa-2026-12-21-am",
+  "issued_at_lk": "2026-12-21T05:30:00+05:30",
+  "valid_until_lk": "2026-12-22T05:30:00+05:30",
+  "severity": "red",
+  "sources": ["meteo.gov.lk", "DMC 117", "NBRO"],
+  "en": {
+    "title": "Depression Watch & Heavy Rain Alert",
+    "summary": "Southwest Bay of Bengal disturbance monitored for potential depression development; deep-sea fishing restrictions active.",
+    "marine_zone": "05°N–02°S, 80°E–87°E (Do not sail)",
+    "fb_caption": "Lanka Weather Alert (Dec 21): Monitor meteo.gov.lk and DMC 117 for depression & coastal updates."
+  },
+  "si": {
+    "title": "පීඩන අවපාත සහ තද වැසි අනතුරු ඇඟවීම",
+    "summary": "නිරිතදිග බෙංගාල බොක්ක ආශ්‍රිත පද්ධතිය ගැන අවධානයෙන් සිටින්න; ගැඹුරු මුහුදු ධීවර සීමා ක්‍රියාත්මකයි.",
+    "marine_zone": "05°N–02°S, 80°E–87°E (යාත්‍රා නොකරන්න)",
+    "fb_caption": "Lanka Weather Alert (දෙසැ. 21): නිල තොරතුරු සඳහා meteo.gov.lk සහ DMC 117 අනුගමනය කරන්න."
+  }
+}
