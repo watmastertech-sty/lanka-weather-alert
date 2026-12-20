@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lanka Weather Alert</title>
+  <link rel="manifest" href="./manifest.json" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0b1320; color: #f1f5f9; padding: 16px; }
+    .card { max-width: 640px; margin: 0 auto; background: #132238; border-radius: 14px; padding: 18px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; background: #dc2626; }
+    button { padding: 8px 12px; border-radius: 8px; border: 0; cursor: pointer; font-weight: 600; margin-right: 8px; }
+    .meta { color: #94a3b8; font-size: 13px; margin-top: 8px; }
+    pre { white-space: pre-wrap; background: #0b1320; padding: 12px; border-radius: 8px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+      <span id="severity" class="badge">ALERT</span>
+      <div>
+        <button onclick="setLang('si')">සිංහල</button>
+        <button onclick="setLang('en')">English</button>
+      </div>
+    </div>
+    <h1 id="title" style="margin:12px 0 6px; font-size:22px;">Loading...</h1>
+    <p id="summary"></p>
+    <p><strong>Marine:</strong> <span id="marine"></span></p>
+    <div class="meta" id="meta"></div>
+    <h3>FB Post Draft</h3>
+    <pre id="caption"></pre>
+    <button onclick="copyCaption()">Copy FB Caption</button>
+  </div>
+  <script>
+    let bulletin = null;
+    let lang = "si";
+    async function loadData() {
+      const res = await fetch("./data/latest.json?t=" + Date.now());
+      bulletin = await res.json();
+      render();
+    }
+    function setLang(next) { lang = next; render(); }
+    function render() {
+      if (!bulletin) return;
+      const block = bulletin[lang] || bulletin.en;
+      document.getElementById("severity").textContent = (bulletin.severity || "info").toUpperCase();
+      document.getElementById("title").textContent = block.title;
+      document.getElementById("summary").textContent = block.summary;
+      document.getElementById("marine").textContent = block.marine_zone;
+      document.getElementById("caption").textContent = block.fb_caption;
+      document.getElementById("meta").textContent =
+        `Issued: ${bulletin.issued_at_lk} | Sources: ${(bulletin.sources || []).join(", ")}`;
+    }
+    function copyCaption() {
+      navigator.clipboard?.writeText(document.getElementById("caption").textContent);
+    }
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+    loadData();
+  </script>
+</body>
+</html>
