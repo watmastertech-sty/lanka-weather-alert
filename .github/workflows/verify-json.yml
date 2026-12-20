@@ -1,0 +1,20 @@
+name: Verify Bulletin JSON
+on:
+  push:
+    paths: ["data/latest.json"]
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON structure
+        run: |
+          python3 -c '
+          import json
+          with open("data/latest.json", encoding="utf-8") as f:
+              d = json.load(f)
+          for k in ["id", "issued_at_lk", "severity", "en", "si"]:
+              assert k in d, f"Missing {k}"
+          print("OK:", d["id"])
+          '
