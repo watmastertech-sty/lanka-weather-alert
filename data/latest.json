@@ -134,6 +134,8 @@
       "rain_mm": 0.6
     }
   ],
-  "districts_updated_at_lk": "2026-12-21T03:33:47+05:30",
-  "forecast_model_source": "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)"
+  "districts_updated_at_lk": "2026-12-21T03:51:34+05:30",
+  "forecast_model_source": "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)",
+  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (21/12 03:51): ප්‍රධාන වැසි අවස්ථා (ආදර්ශ): බදුල්ල 96%, හම්බන්තොට 80%, රත්නපුර 76%, ගාල්ල 86%. නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
+  "draft_en_district_summary": "District model guidance (21/12 03:51): Badulla 11.8mm, Hambantota 10.1mm, Ratnapura 8.5mm, Galle 6.2mm. Verify official alerts on meteo.gov.lk."
 }
