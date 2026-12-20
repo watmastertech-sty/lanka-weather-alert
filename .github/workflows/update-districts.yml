@@ -1,0 +1,36 @@
+name: Update Sri Lanka District Forecast
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 05:30 AM LK
+    - cron: "0 7 * * *"   # 12:30 PM LK
+    - cron: "0 13 * * *"  # 06:30 PM LK
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-districts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch Open-Meteo district forecasts
+        run: python3 scripts/update_districts.py
+
+      - name: Commit updated data/latest.json
+        run: |
+          git config user.name "lanka-weather-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/latest.json
+          if git diff --staged --quiet; then
+            echo "No district changes to commit."
+          else
+            git commit -m "chore: update Sri Lanka district forecasts"
+            git push
+          fi
