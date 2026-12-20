@@ -1,0 +1,9 @@
+{
+  "name": "Lanka Weather Alert",
+  "short_name": "LankaWeather",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1320",
+  "theme_color": "#0f2942",
+  "icons": []
+}
