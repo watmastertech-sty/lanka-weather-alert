@@ -24,118 +24,118 @@
     {
       "district": "Colombo",
       "district_si": "කොළඹ",
-      "temp_max_c": 30.7,
-      "temp_min_c": 24.7,
-      "rain_prob_pct": 39,
-      "rain_mm": 0.0
+      "temp_max_c": 32.0,
+      "temp_min_c": 24.5,
+      "rain_prob_pct": 76,
+      "rain_mm": 1.5
     },
     {
       "district": "Kandy",
       "district_si": "මහනුවර",
-      "temp_max_c": 27.5,
-      "temp_min_c": 21.3,
-      "rain_prob_pct": 74,
-      "rain_mm": 0.1
+      "temp_max_c": 28.9,
+      "temp_min_c": 20.7,
+      "rain_prob_pct": 37,
+      "rain_mm": 0.0
     },
     {
       "district": "Galle",
       "district_si": "ගාල්ල",
-      "temp_max_c": 29.9,
-      "temp_min_c": 23.5,
-      "rain_prob_pct": 94,
-      "rain_mm": 5.6
+      "temp_max_c": 29.5,
+      "temp_min_c": 24.3,
+      "rain_prob_pct": 100,
+      "rain_mm": 9.9
     },
     {
       "district": "Jaffna",
       "district_si": "යාපනය",
-      "temp_max_c": 28.8,
-      "temp_min_c": 24.2,
-      "rain_prob_pct": 4,
-      "rain_mm": 0.0
+      "temp_max_c": 28.9,
+      "temp_min_c": 24.8,
+      "rain_prob_pct": 10,
+      "rain_mm": 0.7
     },
     {
       "district": "Trincomalee",
       "district_si": "ත්‍රිකුණාමලය",
-      "temp_max_c": 28.3,
-      "temp_min_c": 25.6,
-      "rain_prob_pct": 45,
+      "temp_max_c": 28.4,
+      "temp_min_c": 26.0,
+      "rain_prob_pct": 12,
       "rain_mm": 0.0
     },
     {
       "district": "Batticaloa",
       "district_si": "මඩකලපුව",
-      "temp_max_c": 27.8,
-      "temp_min_c": 25.6,
-      "rain_prob_pct": 86,
-      "rain_mm": 1.6
+      "temp_max_c": 28.6,
+      "temp_min_c": 25.0,
+      "rain_prob_pct": 45,
+      "rain_mm": 2.4
     },
     {
       "district": "Ampara",
       "district_si": "අම්පාර",
-      "temp_max_c": 27.3,
-      "temp_min_c": 23.9,
-      "rain_prob_pct": 98,
-      "rain_mm": 6.8
+      "temp_max_c": 28.1,
+      "temp_min_c": 24.0,
+      "rain_prob_pct": 82,
+      "rain_mm": 8.7
     },
     {
       "district": "Hambantota",
       "district_si": "හම්බන්තොට",
-      "temp_max_c": 28.8,
-      "temp_min_c": 24.3,
-      "rain_prob_pct": 76,
-      "rain_mm": 1.6
+      "temp_max_c": 27.9,
+      "temp_min_c": 24.1,
+      "rain_prob_pct": 80,
+      "rain_mm": 2.3
     },
     {
       "district": "Badulla",
       "district_si": "බදුල්ල",
-      "temp_max_c": 23.4,
-      "temp_min_c": 20.5,
-      "rain_prob_pct": 96,
-      "rain_mm": 9.4
+      "temp_max_c": 25.7,
+      "temp_min_c": 20.2,
+      "rain_prob_pct": 100,
+      "rain_mm": 8.3
     },
     {
       "district": "Nuwara Eliya",
       "district_si": "නුවරඑළිය",
-      "temp_max_c": 17.9,
-      "temp_min_c": 13.2,
-      "rain_prob_pct": 88,
-      "rain_mm": 2.4
+      "temp_max_c": 20.3,
+      "temp_min_c": 12.3,
+      "rain_prob_pct": 71,
+      "rain_mm": 0.5
     },
     {
       "district": "Ratnapura",
       "district_si": "රත්නපුර",
-      "temp_max_c": 29.6,
-      "temp_min_c": 23.4,
-      "rain_prob_pct": 94,
-      "rain_mm": 4.4
+      "temp_max_c": 30.8,
+      "temp_min_c": 24.0,
+      "rain_prob_pct": 98,
+      "rain_mm": 10.4
     },
     {
       "district": "Anuradhapura",
       "district_si": "අනුරාධපුර",
-      "temp_max_c": 28.5,
-      "temp_min_c": 23.4,
-      "rain_prob_pct": 39,
+      "temp_max_c": 28.9,
+      "temp_min_c": 23.0,
+      "rain_prob_pct": 12,
       "rain_mm": 0.0
     },
     {
       "district": "Polonnaruwa",
       "district_si": "පොළොන්නරුව",
-      "temp_max_c": 28.4,
-      "temp_min_c": 24.0,
-      "rain_prob_pct": 70,
-      "rain_mm": 0.6
+      "temp_max_c": 29.0,
+      "temp_min_c": 23.6,
+      "rain_prob_pct": 53,
+      "rain_mm": 1.0
     },
     {
       "district": "Kurunegala",
       "district_si": "කුරුණෑගල",
-      "temp_max_c": 28.4,
-      "temp_min_c": 23.8,
-      "rain_prob_pct": 22,
+      "temp_max_c": 30.1,
+      "temp_min_c": 22.9,
+      "rain_prob_pct": 27,
       "rain_mm": 0.0
     }
   ],
-  "districts_updated_at_lk": "2026-12-22T19:22:18+05:30",
+  "districts_updated_at_lk": "2026-12-23T06:03:12+05:30",
   "forecast_model_source": "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)",
-  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (22/12 19:22): ප්‍රධාන වැසි අවස්ථා (ආදර්ශ): බදුල්ල 96%, අම්පාර 98%, ගාල්ල 94%, රත්නපුර 94%. නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
-  "draft_en_district_summary": "District model guidance (22/12 19:22): Badulla 9.4mm, Ampara 6.8mm, Galle 5.6mm, Ratnapura 4.4mm. Verify official alerts on meteo.gov.lk."
+  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (23/12 06:03): ප්‍රධාන වැසි අවස්ථා (ආදර්ශ): රත්නපුර 98%, ගාල්ල 100%, අම්පාර 82%, බදුල්ල 100%. නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
+  "draft_en_district_summary": "District model guidance (23/12 06:03): Ratnapura 10.4mm, Galle 9.9mm, Ampara 8.7mm, Badulla 8.3mm. Verify official alerts on meteo.gov.lk."
 }
