@@ -24,118 +24,118 @@
     {
       "district": "Colombo",
       "district_si": "කොළඹ",
-      "temp_max_c": 31.7,
+      "temp_max_c": 30.3,
       "temp_min_c": 24.8,
       "rain_prob_pct": 100,
-      "rain_mm": 6.0
+      "rain_mm": 2.2
     },
     {
       "district": "Kandy",
       "district_si": "මහනුවර",
-      "temp_max_c": 29.1,
-      "temp_min_c": 22.2,
+      "temp_max_c": 28.7,
+      "temp_min_c": 22.4,
       "rain_prob_pct": 100,
-      "rain_mm": 8.5
+      "rain_mm": 19.6
     },
     {
       "district": "Galle",
       "district_si": "ගාල්ල",
-      "temp_max_c": 29.9,
-      "temp_min_c": 24.1,
+      "temp_max_c": 30.8,
+      "temp_min_c": 23.9,
       "rain_prob_pct": 100,
-      "rain_mm": 10.7
+      "rain_mm": 34.9
     },
     {
       "district": "Jaffna",
       "district_si": "යාපනය",
-      "temp_max_c": 28.8,
-      "temp_min_c": 24.9,
-      "rain_prob_pct": 100,
-      "rain_mm": 3.9
+      "temp_max_c": 27.9,
+      "temp_min_c": 24.1,
+      "rain_prob_pct": 99,
+      "rain_mm": 10.2
     },
     {
       "district": "Trincomalee",
       "district_si": "ත්‍රිකුණාමලය",
-      "temp_max_c": 27.6,
-      "temp_min_c": 25.0,
+      "temp_max_c": 26.9,
+      "temp_min_c": 24.3,
       "rain_prob_pct": 100,
-      "rain_mm": 10.3
+      "rain_mm": 25.9
     },
     {
       "district": "Batticaloa",
       "district_si": "මඩකලපුව",
-      "temp_max_c": 27.5,
-      "temp_min_c": 24.8,
-      "rain_prob_pct": 100,
-      "rain_mm": 7.4
+      "temp_max_c": 28.2,
+      "temp_min_c": 24.9,
+      "rain_prob_pct": 97,
+      "rain_mm": 11.1
     },
     {
       "district": "Ampara",
       "district_si": "අම්පාර",
-      "temp_max_c": 28.7,
-      "temp_min_c": 24.1,
-      "rain_prob_pct": 100,
-      "rain_mm": 9.1
+      "temp_max_c": 29.1,
+      "temp_min_c": 24.2,
+      "rain_prob_pct": 96,
+      "rain_mm": 9.8
     },
     {
       "district": "Hambantota",
       "district_si": "හම්බන්තොට",
-      "temp_max_c": 30.6,
-      "temp_min_c": 24.9,
+      "temp_max_c": 30.2,
+      "temp_min_c": 24.7,
       "rain_prob_pct": 100,
-      "rain_mm": 11.2
+      "rain_mm": 4.3
     },
     {
       "district": "Badulla",
       "district_si": "බදුල්ල",
-      "temp_max_c": 25.0,
-      "temp_min_c": 21.9,
+      "temp_max_c": 26.2,
+      "temp_min_c": 21.4,
       "rain_prob_pct": 100,
-      "rain_mm": 21.4
+      "rain_mm": 41.2
     },
     {
       "district": "Nuwara Eliya",
       "district_si": "නුවරඑළිය",
-      "temp_max_c": 19.7,
-      "temp_min_c": 13.9,
+      "temp_max_c": 18.7,
+      "temp_min_c": 14.4,
       "rain_prob_pct": 100,
-      "rain_mm": 12.9
+      "rain_mm": 19.7
     },
     {
       "district": "Ratnapura",
       "district_si": "රත්නපුර",
-      "temp_max_c": 32.7,
-      "temp_min_c": 23.9,
+      "temp_max_c": 32.4,
+      "temp_min_c": 24.2,
       "rain_prob_pct": 100,
-      "rain_mm": 5.7
+      "rain_mm": 7.4
     },
     {
       "district": "Anuradhapura",
       "district_si": "අනුරාධපුර",
-      "temp_max_c": 28.6,
-      "temp_min_c": 23.8,
+      "temp_max_c": 27.7,
+      "temp_min_c": 23.3,
       "rain_prob_pct": 100,
-      "rain_mm": 12.3
+      "rain_mm": 32.4
     },
     {
       "district": "Polonnaruwa",
       "district_si": "පොළොන්නරුව",
-      "temp_max_c": 28.2,
+      "temp_max_c": 28.0,
       "temp_min_c": 24.2,
       "rain_prob_pct": 100,
-      "rain_mm": 14.5
+      "rain_mm": 16.9
     },
     {
       "district": "Kurunegala",
       "district_si": "කුරුණෑගල",
-      "temp_max_c": 30.4,
+      "temp_max_c": 29.8,
       "temp_min_c": 23.7,
       "rain_prob_pct": 100,
-      "rain_mm": 20.7
+      "rain_mm": 23.4
     }
   ],
-  "districts_updated_at_lk": "2026-12-29T06:32:23+05:30",
+  "districts_updated_at_lk": "2026-12-29T13:29:13+05:30",
   "forecast_model_source": "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)",
-  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (29/12 06:32): ඉහළ වැසි අපේක්ෂිත (ආදර්ශ): බදුල්ල (21.4 මි.මී.), කුරුණෑගල (20.7 මි.මී.). නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
-  "draft_en_district_summary": "District model guidance (29/12 06:32): Badulla 21.4mm, Kurunegala 20.7mm, Polonnaruwa 14.5mm, Nuwara Eliya 12.9mm. Verify official alerts on meteo.gov.lk."
+  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (29/12 13:29): ඉහළ වැසි අපේක්ෂිත (ආදර්ශ): බදුල්ල (41.2 මි.මී.), ගාල්ල (34.9 මි.මී.), අනුරාධපුර (32.4 මි.මී.), ත්‍රිකුණාමලය (25.9 මි.මී.), කුරුණෑගල (23.4 මි.මී.). නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
+  "draft_en_district_summary": "District model guidance (29/12 13:29): Badulla 41.2mm, Galle 34.9mm, Anuradhapura 32.4mm, Trincomalee 25.9mm. Verify official alerts on meteo.gov.lk."
 }
