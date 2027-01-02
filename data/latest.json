@@ -26,7 +26,7 @@
       "district_si": "කොළඹ",
       "temp_max_c": 33.2,
       "temp_min_c": 25.1,
-      "rain_prob_pct": 8,
+      "rain_prob_pct": 6,
       "rain_mm": 0.0
     },
     {
@@ -34,7 +34,7 @@
       "district_si": "මහනුවර",
       "temp_max_c": 29.1,
       "temp_min_c": 21.9,
-      "rain_prob_pct": 49,
+      "rain_prob_pct": 57,
       "rain_mm": 0.0
     },
     {
@@ -42,7 +42,7 @@
       "district_si": "ගාල්ල",
       "temp_max_c": 30.7,
       "temp_min_c": 23.4,
-      "rain_prob_pct": 91,
+      "rain_prob_pct": 84,
       "rain_mm": 3.8
     },
     {
@@ -50,7 +50,7 @@
       "district_si": "යාපනය",
       "temp_max_c": 29.2,
       "temp_min_c": 25.6,
-      "rain_prob_pct": 33,
+      "rain_prob_pct": 4,
       "rain_mm": 0.3
     },
     {
@@ -58,7 +58,7 @@
       "district_si": "ත්‍රිකුණාමලය",
       "temp_max_c": 28.8,
       "temp_min_c": 26.4,
-      "rain_prob_pct": 39,
+      "rain_prob_pct": 55,
       "rain_mm": 0.4
     },
     {
@@ -66,7 +66,7 @@
       "district_si": "මඩකලපුව",
       "temp_max_c": 29.4,
       "temp_min_c": 25.8,
-      "rain_prob_pct": 51,
+      "rain_prob_pct": 78,
       "rain_mm": 2.6
     },
     {
@@ -74,7 +74,7 @@
       "district_si": "අම්පාර",
       "temp_max_c": 29.4,
       "temp_min_c": 24.2,
-      "rain_prob_pct": 64,
+      "rain_prob_pct": 82,
       "rain_mm": 0.4
     },
     {
@@ -82,7 +82,7 @@
       "district_si": "හම්බන්තොට",
       "temp_max_c": 31.6,
       "temp_min_c": 25.5,
-      "rain_prob_pct": 27,
+      "rain_prob_pct": 24,
       "rain_mm": 0.4
     },
     {
@@ -90,7 +90,7 @@
       "district_si": "බදුල්ල",
       "temp_max_c": 26.2,
       "temp_min_c": 18.9,
-      "rain_prob_pct": 97,
+      "rain_prob_pct": 96,
       "rain_mm": 4.6
     },
     {
@@ -106,7 +106,7 @@
       "district_si": "රත්නපුර",
       "temp_max_c": 32.6,
       "temp_min_c": 22.5,
-      "rain_prob_pct": 35,
+      "rain_prob_pct": 31,
       "rain_mm": 0.0
     },
     {
@@ -114,7 +114,7 @@
       "district_si": "අනුරාධපුර",
       "temp_max_c": 29.0,
       "temp_min_c": 24.0,
-      "rain_prob_pct": 37,
+      "rain_prob_pct": 48,
       "rain_mm": 0.7
     },
     {
@@ -122,7 +122,7 @@
       "district_si": "පොළොන්නරුව",
       "temp_max_c": 29.6,
       "temp_min_c": 24.3,
-      "rain_prob_pct": 31,
+      "rain_prob_pct": 35,
       "rain_mm": 0.0
     },
     {
@@ -130,12 +130,12 @@
       "district_si": "කුරුණෑගල",
       "temp_max_c": 30.1,
       "temp_min_c": 23.2,
-      "rain_prob_pct": 0,
+      "rain_prob_pct": 14,
       "rain_mm": 0.0
     }
   ],
-  "districts_updated_at_lk": "2027-01-02T06:03:28+05:30",
+  "districts_updated_at_lk": "2027-01-02T13:10:38+05:30",
   "forecast_model_source": "Open-Meteo (model guidance; verify warnings on meteo.gov.lk)",
-  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (02/01 06:03): ප්‍රධාන වැසි අවස්ථා (ආදර්ශ): බදුල්ල 97%, ගාල්ල 91%, මඩකලපුව 51%, නුවරඑළිය 57%. නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
-  "draft_en_district_summary": "District model guidance (02/01 06:03): Badulla 4.6mm, Galle 3.8mm, Batticaloa 2.6mm, Nuwara Eliya 1.0mm. Verify official alerts on meteo.gov.lk."
+  "draft_si_district_summary": "📊 දිස්ත්‍රික් ආදර්ශ දැක්ම (02/01 13:10): ප්‍රධාන වැසි අවස්ථා (ආදර්ශ): බදුල්ල 96%, ගාල්ල 84%, මඩකලපුව 78%, නුවරඑළිය 57%. නිල අනතුරු meteo.gov.lk සහ DMC 117 හි තහවුරු කරන්න.",
+  "draft_en_district_summary": "District model guidance (02/01 13:10): Badulla 4.6mm, Galle 3.8mm, Batticaloa 2.6mm, Nuwara Eliya 1.0mm. Verify official alerts on meteo.gov.lk."
 }
